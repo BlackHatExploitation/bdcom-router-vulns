@@ -131,3 +131,5 @@ When chained together (Vuln #1 + Vuln #2):
 ---
 
 For authorized security testing and educational purposes only.
+
+Video PoC : https://t.me/sploitus_agency/1449
